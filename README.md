@@ -1,12 +1,12 @@
-# MintWare Equalizer for micro:bit
+# MINTware Equalizer for micro:bit
 
-Equalizer display for WS2812B LED panels (**8x8, 16x16 and 32x8**). The microphone of the **micro:bit V2** measures the sound level. All bars move at the same time, rise fast and fall slowly, with a white peak dot on top. Every column has its own rainbow color. It is a lively look made from the overall loudness, not a real frequency spectrum. Built on **MintWare Matrix**, which is loaded automatically.
+Equalizer display for WS2812B LED panels (**8x8, 16x16 and 32x8**). The microphone of the **micro:bit V2** measures the sound level. All bars move at the same time, rise fast and fall slowly, with a white peak dot on top. Every column has its own rainbow color. It is a lively look made from the overall loudness, not a real frequency spectrum. Built on **MINTware Matrix**, which is loaded automatically.
 
 > The micro:bit measures only the overall loudness, not single frequencies. So the display shows the **sound level over time**, not a real frequency spectrum. It needs a micro:bit **V2** (microphone).
 
 ## Wiring
 
-Same as MintWare Matrix: DIN to P0 (or P1, P2, P8, P12–P16), GND to GND, 5 V from an **external power supply**. Connect all grounds together and keep the brightness low (`set matrix brightness`).
+Same as MINTware Matrix: DIN to P0 (or P1, P2, P8, P12–P16), GND to GND, 5 V from an **external power supply**. Connect all grounds together and keep the brightness low (`set matrix brightness`).
 
 ## Example
 

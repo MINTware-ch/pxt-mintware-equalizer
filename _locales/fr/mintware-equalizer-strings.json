@@ -1,5 +1,5 @@
 {
-    "mintwareEqualizer|block": "MintWare Equalizer",
+    "mintwareEqualizer|block": "MINTware Equalizer",
     "{id:group}Setup": "Configuration",
     "{id:group}Equalizer": "Égaliseur",
     "mintwareEqualizer.setup|block": "configurer l'égaliseur sur la broche %pin taille %size disposition %layout",

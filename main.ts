@@ -2,7 +2,7 @@
  * Equalizer display for WS2812B LED panels (8x8, 16x16, 32x8).
  * The micro:bit V2 microphone gives the sound level. It is shown as colored bars that all move at the same time, with a falling peak dot on top.
  */
-//% color="#1A8A87" icon="\uf06c" block="MintWare Equalizer"
+//% color="#1A8A87" icon="\uf06c" block="MINTware Equalizer"
 //% groups='["Setup", "Equalizer"]'
 namespace mintwareEqualizer {
     let gridWidth = 8
@@ -94,7 +94,7 @@ namespace mintwareEqualizer {
 
     /**
      * Set up the LED panel for the equalizer. Choose the size of your panel.
-     * You can also use "set up matrix" of MintWare Matrix, but then call this block too, so the equalizer knows the size.
+     * You can also use "set up matrix" of MINTware Matrix, but then call this block too, so the equalizer knows the size.
      * @param pin pin the data input (DIN) of the panel is connected to
      * @param size panel size: 8x8, 16x16 or 32x8
      * @param layout how the LED chain runs over the panel

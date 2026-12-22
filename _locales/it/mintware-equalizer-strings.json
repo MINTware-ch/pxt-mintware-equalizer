@@ -1,5 +1,5 @@
 {
-    "mintwareEqualizer|block": "MintWare Equalizer",
+    "mintwareEqualizer|block": "MINTware Equalizer",
     "{id:group}Setup": "Impostazioni",
     "{id:group}Equalizer": "Equalizzatore",
     "mintwareEqualizer.setup|block": "imposta l'equalizzatore al pin %pin dimensione %size disposizione %layout",

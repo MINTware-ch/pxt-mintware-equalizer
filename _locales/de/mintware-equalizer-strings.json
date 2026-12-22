@@ -1,0 +1,12 @@
+{
+    "mintwareEqualizer|block": "MintWare Equalizer",
+    "{id:group}Setup": "Einrichten",
+    "{id:group}Equalizer": "Equalizer",
+    "mintwareEqualizer.setup|block": "Equalizer einrichten an Pin %pin Grösse %size Anordnung %layout",
+    "mintwareEqualizer.start|block": "Equalizer starten Tempo %speed ms",
+    "mintwareEqualizer.stop|block": "Equalizer stoppen",
+    "mintwareEqualizer.addLevel|block": "Equalizer-Wert hinzufügen %level",
+    "mintwareEqualizer.setSensitivity|block": "Equalizer-Empfindlichkeit setzen %percent",
+    "mintwareEqualizer.setNoiseLimit|block": "Equalizer-Rauschgrenze setzen %level",
+    "mintwareEqualizer.clear|block": "Equalizer löschen"
+}

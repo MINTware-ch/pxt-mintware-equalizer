@@ -1,0 +1,34 @@
+{
+    "name": "mintware-equalizer",
+    "version": "0.1.0",
+    "description": "MintWare Equalizer: microphone level bars in rainbow colors on WS2812B LED panels (8x8, 16x16, 32x8) with micro:bit V2",
+    "dependencies": {
+        "core": "*",
+        "mintware-matrix": "github:MINTware-ch/pxt-mintware-matrix#v0.4.1"
+    },
+    "files": [
+        "main.ts",
+        "README.md",
+        "docs/setup.md",
+        "docs/start.md",
+        "docs/stop.md",
+        "docs/add-level.md",
+        "docs/set-sensitivity.md",
+        "docs/set-noise-limit.md",
+        "docs/clear.md",
+        "_locales/de/mintware-equalizer-strings.json",
+        "_locales/de/mintware-equalizer-jsdoc-strings.json",
+        "_locales/fr/mintware-equalizer-strings.json",
+        "_locales/fr/mintware-equalizer-jsdoc-strings.json",
+        "_locales/it/mintware-equalizer-strings.json",
+        "_locales/it/mintware-equalizer-jsdoc-strings.json"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "blocksprj",
+    "public": true
+}

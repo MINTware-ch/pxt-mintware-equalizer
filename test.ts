@@ -1,0 +1,7 @@
+mintwareEqualizer.setup(MintMatrixPin.P0, MintMatrixSize.Size16x16, MintMatrixLayout.RowsZigzag)
+mintwareEqualizer.setSensitivity(200)
+mintwareEqualizer.setNoiseLimit(20)
+mintwareEqualizer.addLevel(128)
+mintwareEqualizer.start(60)
+mintwareEqualizer.stop()
+mintwareEqualizer.clear()

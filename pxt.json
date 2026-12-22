@@ -1,6 +1,6 @@
 {
     "name": "mintware-equalizer",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "MintWare Equalizer: microphone level bars in rainbow colors on WS2812B LED panels (8x8, 16x16, 32x8) with micro:bit V2",
     "dependencies": {
         "core": "*",

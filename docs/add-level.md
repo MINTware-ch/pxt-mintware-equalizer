@@ -1,6 +1,6 @@
 # add-level
 
-Adds one value from 0 to 255 instead of the microphone. The bars scroll one step.
+Adds one value from 0 to 255 instead of the microphone. All bars move one step.
 
 ## Example
 
